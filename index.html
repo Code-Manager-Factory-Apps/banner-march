@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banner March · Saltwind Reach</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./features/map/map.css">
+<link rel="stylesheet" href="./features/cards/cards.css">
+<link rel="stylesheet" href="./features/battle/battle.css">
+<link rel="stylesheet" href="./features/ui/ui.css">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./main.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="top"><div class="brand">⚑ BANNER MARCH<small>SALTWIND REACH</small></div><button class="btn" id="mute" aria-label="Mute sound">♫</button></header>
+<main id="menu" class="screen menu">
+<section class="hero">
+<div class="eyebrow">The Saltwind campaign</div>
+<h1>Banner March</h1>
+<p>Lead the blue banners across eleven regions. Take Ember Crown to win, or conquer every rival holding.</p>
+<div class="actions">
+<button class="btn primary" id="newGame">New Campaign</button>
+<button class="btn gold" hidden id="continue">Continue</button>
+<button class="btn" id="tutorial">Show me how</button>
+<button class="btn" id="showRules">Rules &amp; glossary</button>
+</div>
+<section class="rules-copy demo">
+<div><h2>Command a card battle</h2>
+<p>Drag a regiment onto a rival to attack. Approach from two sides for 25% more damage. Try a practice fight without changing your campaign.</p>
+<button class="btn gold" id="preview">Battle preview</button></div>
+<div id="sample"></div>
+</section>
+</section>
+</main>
+<main id="game" class="screen game">
+<div id="howStrip"></div>
+<div class="layout">
+<div class="map-column"><div id="mapHost"></div><div id="statusLine" role="status"></div></div>
+<div id="ui"></div>
+</div>
+<div id="hand"></div>
+<div id="turnBar"></div>
+</main>
+<div id="coach" hidden></div>
+</div>
+<section id="field" class="field-host" hidden></section>
+<div id="modal" role="dialog" aria-modal="true" class="modal-wrap" hidden><div class="modal-content"></div></div>
+</body></html>
